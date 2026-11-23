@@ -1,7 +1,7 @@
-# Graph Report - adaptive-tutor-ios  (2026-11-16)
+# Graph Report - adaptive-tutor-ios  (2026-11-23)
 
 ## Corpus Check
-- 136 files · ~133,411 words
+- 136 files · ~133,446 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 4, .jsonl 1, .xcscheme 1)
 
