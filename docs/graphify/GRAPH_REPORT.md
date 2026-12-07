@@ -1,12 +1,12 @@
-# Graph Report - adaptive-tutor-ios  (2026-11-30)
+# Graph Report - adaptive-tutor-ios  (2026-12-07)
 
 ## Corpus Check
-- 136 files · ~133,446 words
+- 136 files · ~133,980 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 4, .jsonl 1, .xcscheme 1)
 
 ## Summary
-- 734 nodes · 1870 edges · 39 communities (33 shown, 6 thin omitted)
+- 734 nodes · 1872 edges · 39 communities (33 shown, 6 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
@@ -217,16 +217,16 @@ Nodes (5): jest, moduleNameMapper, preset, setupFilesAfterEnv, transformIgnorePa
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `learn.tsx` to `ingest.tsx`, `LearnScreen()`, `package.json`, `setup.tsx`, `search.test.tsx`, `settings.tsx`, `dependencies`, `quiz.tsx`, `adaptive.ts`, `settings.test.tsx`, `quiz.test.tsx`, `KnowledgeGraphView.tsx`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+  _High betweenness centrality (0.063) - this node is a cross-community bridge._
 - **What connects `expo/tsconfig.base` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `learn.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.05745814307458143 - nodes in this community are weakly interconnected._
-- **Why does `getStudent()` connect `quiz.tsx` to `learn.tsx`, `LearnScreen()`, `data.ts`, `gamify.ts`, `setup.tsx`, `search.test.tsx`, `settings.tsx`, `quiz-gen.ts`, `llm.ts`, `adaptive.ts`, `SetupScreen()`, `orchestrator.ts`?**
-  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+- **Why does `expo-router` connect `learn.tsx` to `ingest.tsx`, `LearnScreen()`, `package.json`, `setup.tsx`, `search.test.tsx`, `settings.tsx`, `dependencies`, `quiz.tsx`, `adaptive.ts`, `quiz.test.tsx`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **Should `ingest.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.07532467532467532 - nodes in this community are weakly interconnected._
-- **Why does `react-native` connect `learn.tsx` to `ingest.tsx`, `package.json`, `setup.tsx`, `settings.tsx`, `dependencies`, `quiz.tsx`, `adaptive.ts`, `KnowledgeGraphView.tsx`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+- **Why does `getStudent()` connect `quiz.tsx` to `learn.tsx`, `LearnScreen()`, `data.ts`, `gamify.ts`, `setup.tsx`, `search.test.tsx`, `settings.tsx`, `quiz-gen.ts`, `llm.ts`, `adaptive.ts`, `SetupScreen()`, `orchestrator.ts`?**
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **Should `LearnScreen()` be split into smaller, more focused modules?**
   _Cohesion score 0.06568832983927324 - nodes in this community are weakly interconnected._
